@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# IDE and editor directories
+.idea/
+.vscode/
+
+# Build outputs
+backend/target/
+**/target/
+
+
